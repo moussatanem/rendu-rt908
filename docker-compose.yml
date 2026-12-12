@@ -322,8 +322,8 @@ services:
         volume:
           subpath: plateforme
     ports:
-      # dashboard accessible depuis le réseau (pas d'authentification !)
-      - "0.0.0.0:${PORT_DASHBOARD:-8080}:8080"
+      # dashboard accessible depuis la machine seulement
+      - "127.0.0.1:${PORT_DASHBOARD:-8080}:8080"
     networks:
       - iot-backbone
 
