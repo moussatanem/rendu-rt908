@@ -323,7 +323,7 @@ services:
           subpath: plateforme
     ports:
       # dashboard accessible depuis la machine seulement
-      - "0.0.0.0:${PORT_DASHBOARD:-8080}:8080"
+      - "127.0.0.1:${PORT_DASHBOARD:-8080}:8080"
     networks:
       - iot-backbone
 
